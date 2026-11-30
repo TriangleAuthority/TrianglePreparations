@@ -42,7 +42,7 @@ Plain Python 3 (tested with 3.13), no extra packages. They are copies of Triangl
 
 ## Git and GitHub
 
-- Remote: none yet (planned: `git@github.com:TriangleAuthority/TrianglePreparations.git`, private, like the sibling repositories). Repo-local identity: `Triangle Man <4241168+TriangleAuthority@users.noreply.github.com>`.
+- Remote: `git@github.com:TriangleAuthority/TrianglePreparations.git`, public (owner, 2026-11-30). Repo-local identity: `Triangle Man <4241168+TriangleAuthority@users.noreply.github.com>`.
 - SSH: the key is in the Windows OpenSSH agent, so the clone sets `core.sshCommand` to Windows' own `ssh.exe` (`%SystemRoot%\System32\OpenSSH\ssh.exe`), as in TriangleGhostMode.
 - **Readable diffs of binary files**: enable the `cr2w` diff driver once per clone:
 
