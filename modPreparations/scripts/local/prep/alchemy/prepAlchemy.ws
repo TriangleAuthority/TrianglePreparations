@@ -64,7 +64,9 @@ function CreateItem( recipeIndex : int )
 			}
 
 			PopulateData();
-			UpdateItemsById(recipeIndex);
+			// 5.x (build 26940956) no longer updates the list for singleton items; a refill still does: the cost shown changes
+			if(refill || !theGame.GetDefinitionsManager().IsItemSingletonItem(recipe.cookedItemName))
+				UpdateItemsById(recipeIndex);
 			cookedItemName = GetLocStringByKeyExt(m_definitionsManager.GetItemLocalisationKeyName( recipe.cookedItemName ));
 			showNotification(GetLocStringByKeyExt("panel_crafting_successfully_crafted") + ": " + cookedItemName);
 			OnPlaySoundEvent("gui_crafting_craft_item_complete");

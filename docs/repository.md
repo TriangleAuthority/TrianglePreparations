@@ -16,7 +16,7 @@ vanilla-1.32:  Legacy vanilla files (1.32)                       the shared base
 |---|---|
 | `vanilla-1.32` | The root commit: unmodified legacy (1.32, Steam build 3280809) game files under `modPreparations/`. |
 | `legacy-PREP` | `vanilla-1.32` plus the legacy mod in two commits: Community Patch – Base v1.0 (its dependency; the same change as TriangleGhostMode's `legacy-GM`), then Preparations 6.2. See [legacy-mod.md](legacy-mod.md). |
-| `vanilla-5.x` | `vanilla-1.32` plus the same file set from the current 5.x release (Steam build 26238013, `witcher3.exe` 5.0.0.1090142), one commit per release. |
+| `vanilla-5.x` | `vanilla-1.32` plus the same file set from the current 5.x release (Steam build 26940956, `witcher3.exe` 5.0.0.1145604), one commit per release. |
 | `master` | `vanilla-5.x` plus the project's tools and docs and the port. All work happens here or on short-lived branches off it (`prep/<slice>`). |
 
 `vanilla-1.32`, `legacy-PREP` and `vanilla-5.x` hold game and mod data only; their one other file is a `.gitattributes` with `* text=auto`.

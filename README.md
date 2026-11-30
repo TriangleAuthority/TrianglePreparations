@@ -57,7 +57,7 @@ The same layout as TriangleGhostMode and TriangleGwentImprovements: every branch
 |---|---|
 | `vanilla-1.32` | Unmodified legacy (1.32) game files at the mod's paths: the baseline every other branch starts from |
 | `legacy-PREP` | `vanilla-1.32` + Community Patch – Base (the mod's dependency) + Preparations 6.2 (two commits) |
-| `vanilla-5.x` | `vanilla-1.32` + the same game files from the current 5.x release (Steam build 26238013, `witcher3.exe` 5.0.0.1090142) |
+| `vanilla-5.x` | `vanilla-1.32` + the same game files from the current 5.x release (Steam build 26940956, `witcher3.exe` 5.0.0.1145604) |
 | `master` | `vanilla-5.x` + the port (work in progress), plus the README, tools and docs |
 
 - What the mod changed: `git diff legacy-PREP~1 legacy-PREP` (add `-w`)
